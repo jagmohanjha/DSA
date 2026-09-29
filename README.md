@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/jagmohanjha/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
+| [0986-interval-list-intersections](https://github.com/jagmohanjha/DSA/tree/master/0986-interval-list-intersections) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
+| [0986-interval-list-intersections](https://github.com/jagmohanjha/DSA/tree/master/0986-interval-list-intersections) |
 ## Sorting
 |  |
 | ------- |
@@ -59,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jagmohanjha/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/jagmohanjha/DSA/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
