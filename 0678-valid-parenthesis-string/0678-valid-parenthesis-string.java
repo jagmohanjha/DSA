@@ -1,21 +1,24 @@
 class Solution {
-    public boolean checkValidString(String s) {
-      int count =0;
-      int count1 =0;
-      for(int i =0;i<s.length();i++){
-        if(s.charAt(i) == '('){
-            count++;
-            count1++;
-        } else if(s.charAt(i) ==')'){
-            count--;
-            count1--;
-        } else{
-            count--;
-            count1++;
+    public boolean solve(int i ,int state,String s,Boolean[][] memo){
+        if(i==s.length()){
+            if(state == 0){return memo[i][state] = true;}
+            else return  false;
         }
-        if(count < 0)count=0;
-        if(count1 < 0)return false;
-      }
-      return count == 0;
+        if(state < 0)return false;
+        if(memo[i][state] != null)return memo[i][state];
+        if(s.charAt(i) == '('){
+            return memo[i][state] = solve(i+1,state+1,s,memo);
+        }else if(s.charAt(i) == ')'){
+           return memo[i][state] =  solve(i+1,state-1,s,memo);
+        }else{
+            return memo[i][state] = solve(i+1,state,s,memo) ||solve(i+1,state+1,s,memo) || solve(i+1,state-1,s,memo);
+        }
+    }
+    public boolean checkValidString(String s) {
+        Boolean[][] memo = new Boolean[s.length()+1][s.length()+1];
+        for(int i =0;i<s.length()+1;i++){
+        Arrays.fill(memo[i],null);
+        }
+        return solve(0,0,s,memo);
     }
 }
