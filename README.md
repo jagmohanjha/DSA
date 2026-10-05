@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/jagmohanjha/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/jagmohanjha/DSA/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/jagmohanjha/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagmohanjha/DSA/tree/master/0090-subsets-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jagmohanjha/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/jagmohanjha/DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/jagmohanjha/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagmohanjha/DSA/tree/master/0090-subsets-ii) |
 ## Sweep Line
 |  |
@@ -129,5 +131,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/jagmohanjha/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/jagmohanjha/DSA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
