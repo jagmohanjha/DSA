@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/jagmohanjha/DSA/tree/master/0739-daily-temperatures) |
+| [0904-fruit-into-baskets](https://github.com/jagmohanjha/DSA/tree/master/0904-fruit-into-baskets) |
 | [0986-interval-list-intersections](https://github.com/jagmohanjha/DSA/tree/master/0986-interval-list-intersections) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jagmohanjha/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/jagmohanjha/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jagmohanjha/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
+| [0904-fruit-into-baskets](https://github.com/jagmohanjha/DSA/tree/master/0904-fruit-into-baskets) |
 ## Math
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jagmohanjha/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/jagmohanjha/DSA/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jagmohanjha/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Backtracking
 |  |
