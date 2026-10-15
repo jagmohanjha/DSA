@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/jagmohanjha/DSA/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0904-fruit-into-baskets](https://github.com/jagmohanjha/DSA/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/jagmohanjha/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Math
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
 | [0567-permutation-in-string](https://github.com/jagmohanjha/DSA/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0986-interval-list-intersections](https://github.com/jagmohanjha/DSA/tree/master/0986-interval-list-intersections) |
 ## Sorting
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/jagmohanjha/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/jagmohanjha/DSA/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagmohanjha/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jagmohanjha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Trie
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
+| [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagmohanjha/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Sliding Window
 |  |
