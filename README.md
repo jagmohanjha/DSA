@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/jagmohanjha/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/jagmohanjha/DSA/tree/master/0525-contiguous-array) |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/jagmohanjha/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/jagmohanjha/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/jagmohanjha/DSA/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/jagmohanjha/DSA/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/jagmohanjha/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/jagmohanjha/DSA/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/jagmohanjha/DSA/tree/master/0204-count-primes) |
+| [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/jagmohanjha/DSA/tree/master/0525-contiguous-array) |
 | [0713-subarray-product-less-than-k](https://github.com/jagmohanjha/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/jagmohanjha/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -252,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
