@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/jagmohanjha/DSA/tree/master/0525-contiguous-array) |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/jagmohanjha/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0713-subarray-product-less-than-k](https://github.com/jagmohanjha/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/jagmohanjha/DSA/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/jagmohanjha/DSA/tree/master/0904-fruit-into-baskets) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
+| [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 ## String
 |  |
 | ------- |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/jagmohanjha/DSA/tree/master/0134-gas-station) |
 | [0621-task-scheduler](https://github.com/jagmohanjha/DSA/tree/master/0621-task-scheduler) |
+| [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagmohanjha/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/jagmohanjha/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/jagmohanjha/DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/jagmohanjha/DSA/tree/master/0053-maximum-subarray) |
+| [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Binary Search
 |  |
@@ -260,4 +264,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
