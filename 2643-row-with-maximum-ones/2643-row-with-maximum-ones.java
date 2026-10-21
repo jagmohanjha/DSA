@@ -11,9 +11,7 @@ class Solution {
             }
             if(max < ans){
                 max = ans;
-                if(ans1 != i){
-                    ans1 = i;
-                }
+                ans1 = i;
             }
         }
         return new int[]{ans1,max};
