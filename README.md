@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jagmohanjha/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/jagmohanjha/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagmohanjha/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2643-row-with-maximum-ones](https://github.com/jagmohanjha/DSA/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/jagmohanjha/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Hash Table
 |  |
@@ -277,4 +278,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
+## Matrix
+|  |
+| ------- |
+| [2643-row-with-maximum-ones](https://github.com/jagmohanjha/DSA/tree/master/2643-row-with-maximum-ones) |
 <!---LeetCode Topics End-->
