@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/jagmohanjha/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/jagmohanjha/DSA/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/jagmohanjha/DSA/tree/master/0204-count-primes) |
+| [0367-valid-perfect-square](https://github.com/jagmohanjha/DSA/tree/master/0367-valid-perfect-square) |
 | [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 ## Two Pointers
 |  |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/jagmohanjha/DSA/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jagmohanjha/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0367-valid-perfect-square](https://github.com/jagmohanjha/DSA/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/jagmohanjha/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/jagmohanjha/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/jagmohanjha/DSA/tree/master/1004-max-consecutive-ones-iii) |
