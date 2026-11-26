@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/jagmohanjha/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/jagmohanjha/DSA/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/jagmohanjha/DSA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/jagmohanjha/DSA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/jagmohanjha/DSA/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/jagmohanjha/DSA/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/jagmohanjha/DSA/tree/master/0367-valid-perfect-square) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/jagmohanjha/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/jagmohanjha/DSA/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/jagmohanjha/DSA/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/jagmohanjha/DSA/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/jagmohanjha/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagmohanjha/DSA/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
@@ -335,4 +337,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/jagmohanjha/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
