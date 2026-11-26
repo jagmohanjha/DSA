@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/jagmohanjha/DSA/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/jagmohanjha/DSA/tree/master/0204-count-primes) |
 | [0367-valid-perfect-square](https://github.com/jagmohanjha/DSA/tree/master/0367-valid-perfect-square) |
+| [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jagmohanjha/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/jagmohanjha/DSA/tree/master/0053-maximum-subarray) |
 | [0198-house-robber](https://github.com/jagmohanjha/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagmohanjha/DSA/tree/master/0213-house-robber-ii) |
+| [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Binary Search
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/jagmohanjha/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/jagmohanjha/DSA/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -328,4 +331,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/jagmohanjha/DSA/tree/master/1920-build-array-from-permutation) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
