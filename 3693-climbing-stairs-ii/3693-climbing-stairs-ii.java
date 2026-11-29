@@ -1,25 +1,24 @@
 class Solution {
-    public int solve(int n,int[] cost, int[] dp){
-        if(n==0)return 0;
-        int a  = Integer.MAX_VALUE;
-        int b  = Integer.MAX_VALUE;
-        int c  = Integer.MAX_VALUE;
-        if(dp[n] != -1)return dp[n];
-        if(n-1 >= 0){
-         a  = solve(n-1,cost,dp) + (cost[n-1] + 1);
-        }
-        if(n-2 >= 0){
-         b  = solve(n-2,cost,dp) + (cost[n-1] + 4);
-        }
-        if(n-3 >= 0){
-         c  = solve(n-3,cost,dp) + (cost[n-1] + 9);
-        }
-        int d = Math.min(a,b);
-        return dp[n] = Math.min(c,d);
-    }
     public int climbStairs(int n, int[] costs) {
+        if(n==0)return 0;
         int[] dp = new int[n+1];
-        Arrays.fill(dp,-1);
-        return solve(n,costs,dp);
+        dp[0] = 0;
+        for(int i = 1;i<=n;i++){
+            int a  = Integer.MAX_VALUE;
+            int b  = Integer.MAX_VALUE;
+            int c  = Integer.MAX_VALUE;
+            if(i-1 >= 0){
+                a =  dp[i-1] +costs[i-1] + 1;
+            }
+            if(i-2 >= 0){
+                b = dp[i-2] + (costs[i-1] + 4);
+            }
+            if(i-3 >= 0){
+                c = dp[i-3] + (costs[i-1] + 9);
+            }
+            int d = Math.min(a,b);
+            dp[i] = Math.min(c,d);
+        }
+        return dp[n];
     }
 }
