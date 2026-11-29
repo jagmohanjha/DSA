@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagmohanjha/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2643-row-with-maximum-ones](https://github.com/jagmohanjha/DSA/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/jagmohanjha/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3693-climbing-stairs-ii](https://github.com/jagmohanjha/DSA/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jagmohanjha/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/jagmohanjha/DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [3693-climbing-stairs-ii](https://github.com/jagmohanjha/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Binary Search
 |  |
 | ------- |
