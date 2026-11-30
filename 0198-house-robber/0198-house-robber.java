@@ -1,20 +1,15 @@
 class Solution {
     public int rob(int[] nums) {
-        int[] memo = new int[nums.length];
-        for(int i=0;i<memo.length;i++){
-            memo[i] = -1;
+        int[] dp = new int[nums.length+1];
+        dp[0] = nums[0];
+        for(int i =1;i<nums.length;i++){
+            int pick = nums[i];
+            if(i > 1){
+             pick += dp[i-2];
+            }
+           int  not_pick = dp[i-1];
+            dp[i] = Math.max(pick,not_pick);
         }
-        return solve(nums,0,memo);
-    }
-    public int solve(int[] arr,int i,int[] memo){
-        if(i>=arr.length){
-            return 0;
-        }
-        if(memo[i]!=-1){
-            return memo[i];
-        }
-        int take = arr[i] + solve(arr,i+2,memo);
-        int not_take = solve(arr,i+1,memo);
-        return memo[i]=Math.max(take,not_take);
+        return dp[nums.length-1];
     }
 }
