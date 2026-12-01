@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/jagmohanjha/DSA/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/jagmohanjha/DSA/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
 | [0303-range-sum-query-immutable](https://github.com/jagmohanjha/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/jagmohanjha/DSA/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/jagmohanjha/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/jagmohanjha/DSA/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
@@ -313,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/jagmohanjha/DSA/tree/master/0064-minimum-path-sum) |
+| [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [2643-row-with-maximum-ones](https://github.com/jagmohanjha/DSA/tree/master/2643-row-with-maximum-ones) |
 ## Counting Sort
 |  |
