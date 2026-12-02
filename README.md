@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
 | [0303-range-sum-query-immutable](https://github.com/jagmohanjha/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/jagmohanjha/DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/jagmohanjha/DSA/tree/master/0496-next-greater-element-i) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/jagmohanjha/DSA/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
+| [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
+| [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -374,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/jagmohanjha/DSA/tree/master/0303-range-sum-query-immutable) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
