@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/jagmohanjha/DSA/tree/master/0238-product-of-array-except-self) |
 | [0300-longest-increasing-subsequence](https://github.com/jagmohanjha/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/jagmohanjha/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/jagmohanjha/DSA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/jagmohanjha/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jagmohanjha/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/jagmohanjha/DSA/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/jagmohanjha/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/jagmohanjha/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
@@ -397,15 +399,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/jagmohanjha/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/jagmohanjha/DSA/tree/master/0322-coin-change) |
 ## Knapsack Problem
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/jagmohanjha/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/jagmohanjha/DSA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/jagmohanjha/DSA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/jagmohanjha/DSA/tree/master/0322-coin-change) |
 ## Design
 |  |
 | ------- |
