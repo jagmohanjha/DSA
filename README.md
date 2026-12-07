@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/jagmohanjha/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/jagmohanjha/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/jagmohanjha/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/jagmohanjha/DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/jagmohanjha/DSA/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/jagmohanjha/DSA/tree/master/0064-minimum-path-sum) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/jagmohanjha/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/jagmohanjha/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jagmohanjha/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/jagmohanjha/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/jagmohanjha/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/jagmohanjha/DSA/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/jagmohanjha/DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/jagmohanjha/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/jagmohanjha/DSA/tree/master/0056-merge-intervals) |
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/jagmohanjha/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/jagmohanjha/DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/jagmohanjha/DSA/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/jagmohanjha/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/jagmohanjha/DSA/tree/master/0049-group-anagrams) |
 | [0383-ransom-note](https://github.com/jagmohanjha/DSA/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/jagmohanjha/DSA/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/jagmohanjha/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
