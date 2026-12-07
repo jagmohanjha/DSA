@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagmohanjha/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1143-longest-common-subsequence](https://github.com/jagmohanjha/DSA/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jagmohanjha/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jagmohanjha/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/jagmohanjha/DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [1143-longest-common-subsequence](https://github.com/jagmohanjha/DSA/tree/master/1143-longest-common-subsequence) |
 | [3693-climbing-stairs-ii](https://github.com/jagmohanjha/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Binary Search
 |  |
@@ -472,4 +474,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/jagmohanjha/DSA/tree/master/0098-validate-binary-search-tree) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/jagmohanjha/DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
