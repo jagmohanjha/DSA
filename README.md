@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jagmohanjha/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/jagmohanjha/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0128-longest-consecutive-sequence](https://github.com/jagmohanjha/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/jagmohanjha/DSA/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/jagmohanjha/DSA/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/jagmohanjha/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/jagmohanjha/DSA/tree/master/0383-ransom-note) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/jagmohanjha/DSA/tree/master/0024-swap-nodes-in-pairs) |
+| [0146-lru-cache](https://github.com/jagmohanjha/DSA/tree/master/0146-lru-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/jagmohanjha/DSA/tree/master/0146-lru-cache) |
 | [0303-range-sum-query-immutable](https://github.com/jagmohanjha/DSA/tree/master/0303-range-sum-query-immutable) |
 ## 0-1 Knapsack
 |  |
@@ -406,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/jagmohanjha/DSA/tree/master/0347-top-k-frequent-elements) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/jagmohanjha/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
