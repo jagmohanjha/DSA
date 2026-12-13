@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2643-row-with-maximum-ones](https://github.com/jagmohanjha/DSA/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/jagmohanjha/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3693-climbing-stairs-ii](https://github.com/jagmohanjha/DSA/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jagmohanjha/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jagmohanjha/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/jagmohanjha/DSA/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/jagmohanjha/DSA/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/jagmohanjha/DSA/tree/master/0523-continuous-subarray-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jagmohanjha/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/jagmohanjha/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/jagmohanjha/DSA/tree/master/0646-maximum-length-of-pair-chain) |
 | [1122-relative-sort-array](https://github.com/jagmohanjha/DSA/tree/master/1122-relative-sort-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/jagmohanjha/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jagmohanjha/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/jagmohanjha/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/jagmohanjha/DSA/tree/master/0763-partition-labels) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/jagmohanjha/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/jagmohanjha/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
